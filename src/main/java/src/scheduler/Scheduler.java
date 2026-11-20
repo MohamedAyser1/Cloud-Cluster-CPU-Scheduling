@@ -6,6 +6,6 @@ import java.util.List;
 
 
 public interface Scheduler {
-    SimulationResult schedule(List<Process> processes, int contextSwitchTime);
+    SimulationResult schedule(List<Process> processes, int switchTime);
     String getAlgorithmName();
 }
