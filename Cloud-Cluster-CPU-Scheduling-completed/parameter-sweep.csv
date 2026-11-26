@@ -1,0 +1,49 @@
+testCase,algorithm,quantum,contextSwitch,avgWaiting,avgTurnaround,avgResponse
+Test Case 1,Adaptive Container Scheduler (ACS),2,0,3.3333,7.6667,0.6667
+Test Case 1,Preemptive SJF (SRTF),0,0,2.0,6.3333,2.0
+Test Case 1,Adaptive Container Scheduler (ACS),2,1,6.3333,10.6667,1.6667
+Test Case 1,Preemptive SJF (SRTF),0,1,3.0,7.3333,3.0
+Test Case 1,Adaptive Container Scheduler (ACS),2,2,9.3333,13.6667,2.6667
+Test Case 1,Preemptive SJF (SRTF),0,2,4.0,8.3333,4.0
+Test Case 1,Adaptive Container Scheduler (ACS),3,0,4.3333,8.6667,1.6667
+Test Case 1,Preemptive SJF (SRTF),0,0,2.0,6.3333,2.0
+Test Case 1,Adaptive Container Scheduler (ACS),3,1,7.3333,11.6667,2.6667
+Test Case 1,Preemptive SJF (SRTF),0,1,3.0,7.3333,3.0
+Test Case 1,Adaptive Container Scheduler (ACS),3,2,10.3333,14.6667,3.6667
+Test Case 1,Preemptive SJF (SRTF),0,2,4.0,8.3333,4.0
+Test Case 1,Adaptive Container Scheduler (ACS),4,0,3.3333,7.6667,2.6667
+Test Case 1,Preemptive SJF (SRTF),0,0,2.0,6.3333,2.0
+Test Case 1,Adaptive Container Scheduler (ACS),4,1,5.0,9.3333,3.6667
+Test Case 1,Preemptive SJF (SRTF),0,1,3.0,7.3333,3.0
+Test Case 1,Adaptive Container Scheduler (ACS),4,2,6.6667,11.0,4.6667
+Test Case 1,Preemptive SJF (SRTF),0,2,4.0,8.3333,4.0
+Test Case 1,Adaptive Container Scheduler (ACS),5,0,3.6667,8.0,3.0
+Test Case 1,Preemptive SJF (SRTF),0,0,2.0,6.3333,2.0
+Test Case 1,Adaptive Container Scheduler (ACS),5,1,5.3333,9.6667,4.0
+Test Case 1,Preemptive SJF (SRTF),0,1,3.0,7.3333,3.0
+Test Case 1,Adaptive Container Scheduler (ACS),5,2,7.0,11.3333,5.0
+Test Case 1,Preemptive SJF (SRTF),0,2,4.0,8.3333,4.0
+Test Case 2,Adaptive Container Scheduler (ACS),2,0,6.0,11.0,0.3333
+Test Case 2,Preemptive SJF (SRTF),0,0,3.0,8.0,3.0
+Test Case 2,Adaptive Container Scheduler (ACS),2,1,10.0,15.0,1.3333
+Test Case 2,Preemptive SJF (SRTF),0,1,4.0,9.0,4.0
+Test Case 2,Adaptive Container Scheduler (ACS),2,2,14.0,19.0,2.3333
+Test Case 2,Preemptive SJF (SRTF),0,2,5.0,10.0,5.0
+Test Case 2,Adaptive Container Scheduler (ACS),3,0,7.0,12.0,1.3333
+Test Case 2,Preemptive SJF (SRTF),0,0,3.0,8.0,3.0
+Test Case 2,Adaptive Container Scheduler (ACS),3,1,11.0,16.0,2.3333
+Test Case 2,Preemptive SJF (SRTF),0,1,4.0,9.0,4.0
+Test Case 2,Adaptive Container Scheduler (ACS),3,2,15.0,20.0,3.3333
+Test Case 2,Preemptive SJF (SRTF),0,2,5.0,10.0,5.0
+Test Case 2,Adaptive Container Scheduler (ACS),4,0,7.0,12.0,2.3333
+Test Case 2,Preemptive SJF (SRTF),0,0,3.0,8.0,3.0
+Test Case 2,Adaptive Container Scheduler (ACS),4,1,10.0,15.0,3.3333
+Test Case 2,Preemptive SJF (SRTF),0,1,4.0,9.0,4.0
+Test Case 2,Adaptive Container Scheduler (ACS),4,2,12.6667,17.6667,4.3333
+Test Case 2,Preemptive SJF (SRTF),0,2,5.0,10.0,5.0
+Test Case 2,Adaptive Container Scheduler (ACS),5,0,4.6667,9.6667,3.3333
+Test Case 2,Preemptive SJF (SRTF),0,0,3.0,8.0,3.0
+Test Case 2,Adaptive Container Scheduler (ACS),5,1,6.3333,11.3333,4.3333
+Test Case 2,Preemptive SJF (SRTF),0,1,4.0,9.0,4.0
+Test Case 2,Adaptive Container Scheduler (ACS),5,2,8.0,13.0,5.3333
+Test Case 2,Preemptive SJF (SRTF),0,2,5.0,10.0,5.0
