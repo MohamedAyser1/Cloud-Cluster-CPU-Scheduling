@@ -5,11 +5,7 @@ import src.model.SimulationResult;
 import src.model.TimeStepLog;
 import java.util.*;
 
-/**
- * ACS policy: Tier 1 RR always has dispatch preference. A Tier 2 process, once
- * dispatched, runs to completion. Smaller effective priority values are better.
- * Aging is applied as initialPriority - floor(waitInTier2 / agingInterval).
- */
+
 public class ACSScheduler implements Scheduler {
     private final int timeQuantum;
     private final int agingInterval;

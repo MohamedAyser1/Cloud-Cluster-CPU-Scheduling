@@ -8,7 +8,7 @@ import src.scheduler.Scheduler;
 
 import java.util.*;
 
-/** Entry point for the CPU scheduling console simulator. */
+
 public class Main {
     public static void main(String[] args) {
         runInteractiveConsole();
